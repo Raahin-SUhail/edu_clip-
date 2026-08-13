@@ -324,20 +324,17 @@ This project is licensed under the MIT License.
 
 # 👨‍💻 Author
 
-## 👨‍💻 Author
-
 **Raahin Suhail S**
 
-Full Stack Developer | Python Developer
+Full Stack Developer | Backend Python Developer
 
-📧 Email: your-email@gmail.com
+📧 Email: raahinsuhail5@gmail.com
 
-🔗 LinkedIn: https://www.linkedin.com/in/raahin-suhail
+🔗 LinkedIn: https://linkedin.com/in/raahinsuhail
 
-💻 GitHub: https://github.com/Raahin-Suhail
+💻 GitHub: https://github.com/Raahin-SUhail
 
-🌐 Portfolio: https://your-portfolio-url.vercel.app
-
+🌐 Portfolio: https://personal-portfolio-beta-nine-57.vercel.app/
 ---
 
 # ⭐ Support
